@@ -1,8 +1,8 @@
-# PoE2 Enemy Radar Hack
+# Path of Exile 2 Enemy Radar Hack
 
 Download: soon
 
-Off-screen enemy radar for PoE2: edge arrows point to monsters outside the viewport.
+Off-screen enemy radar for Path of Exile 2: edge arrows point to monsters outside the viewport.
 
 ## Options
 
